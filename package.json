@@ -99,7 +99,7 @@
     "@ensdomains/address-encoder": "^0.2.22",
     "@ethersproject/abi": "^5.0.1",
     "bip44-constants": "^8.0.103",
-    "bn.js": "^4.4.0",
+    "bn.js": "^5.2.3",
     "content-hash": "^2.5.2",
     "cross-fetch": "4.0.0",
     "crypto-js": "^4.1.1",
